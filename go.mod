@@ -1,10 +1,10 @@
 module github.com/bbrowning/paude-proxy
 
-go 1.23
+go 1.23.0
 
 require (
 	github.com/elazarl/goproxy v0.0.0-20240726154733-8b0c20506380
-	golang.org/x/oauth2 v0.25.0
+	golang.org/x/oauth2 v0.27.0
 )
 
 require (
